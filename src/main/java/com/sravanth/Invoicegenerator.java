@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class InvoicegeneratorApplication {
+public class Invoicegenerator {
 
 	public static void main(String[] args) {
-		SpringApplication.run(InvoicegeneratorApplication.class, args);
+		SpringApplication.run(Invoicegenerator.class, args);
 	}
 
 }
